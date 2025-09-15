@@ -1,1 +1,1 @@
-# House-Rental-Management-
+A web-based House Rental Management System to simplify property rental processes. Includes features for listing properties, managing tenants, tracking rent payments, and maintaining records. Built for efficient, user-friendly rental management.
